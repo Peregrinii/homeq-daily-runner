@@ -1,0 +1,87 @@
+{
+  "run": {
+    "state_dir": ".\\homeq_runner_state"
+  },
+  "account": {
+    "email": "you@example.com",
+    "password": "",
+    "remember_me": true,
+    "token_ttl_seconds": 86400
+  },
+  "request": {
+    "body": {
+      "page": 1
+    }
+  },
+  "filters": {
+    "include_municipalities": [
+      "göteborg",
+      "göteborgs",
+      "mölndal",
+      "partille",
+      "ale",
+      "lindholmen"
+    ],
+    "exclude_municipalities": [],
+    "exclude_neighborhood_keywords": [
+      "Biskopsgården"
+    ],
+    "min_rooms": null,
+    "max_rooms": null,
+    "min_area": 27,
+    "max_rent": 8200,
+    "min_rent": null,
+    "include_keywords": []
+  },
+  "selection": {
+    "target_rooms": 2,
+    "target_area": 45
+  },
+  "commute": {
+    "enabled": true,
+    "from_address": "GÖTEBORG Central station",
+    "from_lat": 57.70887,
+    "from_lon": 11.97456,
+    "max_minutes": 40,
+    "fallback": true,
+    "fallback_speed_kmh": 45,
+    "rough_speed_kmh": 38,
+    "haversine_margin_minutes": 10
+  },
+  "message": {
+    "template": "Hej! Jag heter Roman och bor i Mölndal. Jag söker en lägenhet med hyresavtal på minst 12 månader. Jag såg annonsen för {title} i {city}. Hyra: {rent} kr, {rooms} rum, {area} kvm. Är den fortfarande ledig, och kan vi boka en visning? Jag kan lämna referenser vid behov."
+  },
+  "output": {
+    "top_n": 5
+  },
+  "scheduler": {
+    "task_name": "HomeQDailyRunner",
+    "time": "12:30",
+    "log_dir": ".\\homeq_runner_logs"
+  },
+  "application_delay_seconds": 1.5,
+  "max_active_applications": 5,
+  "max_commute_minutes": 40,
+  "preferred_areas": [
+    "göteborg",
+    "göteborgs",
+    "mölndal",
+    "partille",
+    "ale",
+    "lindholmen"
+  ],
+  "excluded_areas": [
+    "Stockholm",
+    "Täby",
+    "Linköping",
+    "Ulricehamn",
+    "Filipstad",
+    "Sundsvall"
+  ],
+  "max_rent_per_sqm": null,
+  "freshness_bonus_minutes": 1440,
+  "require_known_area": false,
+  "search": {
+    "max_pages": 40
+  }
+}

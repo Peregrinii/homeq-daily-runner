@@ -1,0 +1,11 @@
+homeq_token.txt
+**/homeq_token*
+homeq_runner_state/
+homeq_runner_logs/
+*.backup_*
+*credential*
+homeq_browser_profile/
+__pycache__/
+*.pyc
+.env
+*.log
